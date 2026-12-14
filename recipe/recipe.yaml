@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.0.0"
+  version: "1.0.1"
 
 package:
   name: eotools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/eotools/eotools-${{ version }}.tar.gz
-  sha256: 0f4e11876e233eb0eb0219063e81a6719ddda0ca4cd697db9d5a0c69f34954e9
+  sha256: 6a146c5b4a752dd4c57f41302e5b6796a461c66e5a0f14131ef6f3cd9678ccb6
 
 build:
   number: 0
